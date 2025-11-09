@@ -1,0 +1,145 @@
+/* Opinionated reset + accessibility niceties */
+:root {
+  --focus-ring: 3px;
+  --focus-color: rgba(59,130,246,0.6); /* blue-500 60% */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Box sizing */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Remove default spacing */
+html, body, p, h1, h2, h3, h4, h5, h6, figure, blockquote, dl, dd {
+  margin: 0;
+}
+
+/* Full height */
+html, body { height: 100%; }
+
+/* Body defaults */
+body {
+  line-height: 1.5;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #111;
+  background: #fff;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+/* Links */
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: none; box-shadow: 0 0 0 var(--focus-ring) var(--focus-color); border-radius: 4px; }
+
+/* Lists */
+ul[role="list"], ol[role="list"], ul, ol { list-style: none; padding: 0; margin: 0; }
+
+/* Images/media */
+img, picture, video, canvas, svg { display: block; max-width: 100%; height: auto; }
+
+/* Form controls baseline */
+input, button, textarea, select {
+  font: inherit;
+  margin: 0;
+}
+
+/* Buttons */
+button { cursor: pointer; background: none; border: none; padding: 0; }
+
+/* Headings: preserve weight, reset margins handled above */
+h1, h2, h3, h4, h5, h6 { font-weight: 600; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; }
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus-visible helper for keyboard users */
+:focus { outline: none; }
+:focus-visible { box-shadow: 0 0 0 var(--focus-ring) var(--focus-color); border-radius: 4px; }
+
+#body{
+  background-color: #060120ff;
+  color: white;
+  padding: 10px;
+}
+#logo{
+  font-size: xx-large;
+  font-weight: 700;
+  position: absolute;
+}
+#folio{
+  color: cyan;
+}
+.nav{
+  margin-bottom: 5em;
+  background-color: rgb(4, 1, 22);
+  width: 23.5em;
+  margin-left: -10px;
+  z-index: 2;
+  position: absolute;
+}
+.link{
+  display: block; 
+  font-size: larger;
+  text-align: center;
+  line-height: 3em;
+  font-weight: 600;
+}
+.link:hover{
+  color: cyan;
+  border-bottom: auto;
+}
+#intro{
+  margin-top: 7em;
+  margin-left: 10px;
+}
+.para{
+  font-size: x-large;
+  font-weight: 500;
+  text-align: left;
+  line-height: 1.5em;
+}
+.span{
+  color: cyan;
+  font-size: xx-large;
+}
+.bio{
+  font-size: large;
+  margin-top: 0.5em;
+}
+#button{
+  color: #060120ff;
+  font-weight: bolder;
+  font-size: large;
+  border: 2px solid cyan;
+  background-color: cyan;
+  border-radius: 1.5em;
+  padding: 0.5em;
+  width: 10em;
+  margin-top: 5em;
+}
+#button:hover{
+  color: white;
+  box-shadow: 5px solid cyan;
+  background-color: #060120ff;
+}
+.about{
+  font-size: 170%;
+  font-weight: bold;
+}
+#aboutSection{
+  margin-top: 3em;
+}
+.me{
+  color: cyan;
+}
